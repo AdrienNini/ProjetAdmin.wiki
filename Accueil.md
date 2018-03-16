@@ -1,0 +1,22 @@
+# Projet d'Administration Système - WoodyToys
+
+## Description du client
+
+L'entreprise WoodyToys est une entreprise qui fabrique de manière artisanale des jouets en bois.
+Son infrastructure se base pour le moment sur un ERP en local et un site de vente en B2B (revendeurs). 
+
+## Cahier des charges
+
+- Mise en place d'un serveur web pour : 
+    - Un site de vitrine ([wt1.ephec-ti.be](http://www.wt1.ephec-ti.be))
+    - Un site de vente b2b ([b2b.wt1.ephec-ti.be](http://b2b.wt1.ephec-ti.be))
+    - Un intranet uniquement accessible depuis le réseau interne ([intranet.ephec-ti.be](http://intranet.ephec-ti.be))
+- Mise en place d'un serveur DNS : 
+    - SOA : accessible depuis l'extérieur
+    - Résolveur : accessible uniquement au réseau interne
+
+# Missions
+
+## Mission 1 : WEB & DNS
+
+### DNS
