@@ -1,4 +1,4 @@
-<h1>Installation de l'image : </h1>
+# Installation de l'image : 
 
 Récupérer l'image : docker pull adrien97nini/wt_web:latest
 
