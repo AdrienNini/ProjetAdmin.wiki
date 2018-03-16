@@ -1,3 +1,5 @@
+<h1>Installation de l'image : </h1>
+
 Récupérer l'image : docker pull adrien97nini/wt_web:latest
 
 Lancer l'image : docker run -d -v /home/dev/www:/var/www -p 80:80 --name web adrien97nini/wt_web:latest
