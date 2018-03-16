@@ -15,6 +15,12 @@ Son infrastructure se base pour le moment sur un ERP en local et un site de vent
     - SOA : accessible depuis l'extérieur
     - Résolveur : accessible uniquement au réseau interne
 
+# Schémas
+
+## Schéma Logique
+![logique](https://raw.githubusercontent.com/AdrienNini/ProjetAdmin/Delivrable/Schéma/Logique.png)
+## Schéma Physique
+![physique](https://raw.githubusercontent.com/AdrienNini/ProjetAdmin/Delivrable/Schéma/Physique.png)
 # Missions
 ## Mission 1 : WEB & DNS
 ### DNS
