@@ -13,5 +13,5 @@ $ docker rm db
 
 Démarrer un nouveau container sur base de la nouvelle image :
 ```
-$ docker run 
+$ docker run --name db adrien97nini/wt_db:latest
 ```
