@@ -1,5 +1,17 @@
-Pour la base de donnée il faut impérativement faire :
-chmod u+x files/init_db
-chmod u+x files/run_db
+# Installation de l'image MySQL
 
-Sinon il risque d'y avoir génération d'erreur
+Télécharger la dernière version de l'image:
+```
+$ docker pull adrien97nini/wt_db:latest
+```
+
+Arrêter et supprimer le container db actuel :
+```
+$ docker stop db
+$ docker rm db
+```
+
+Démarrer un nouveau container sur base de la nouvelle image :
+```
+$ docker run 
+```
