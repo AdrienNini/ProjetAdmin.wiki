@@ -1,5 +1,9 @@
 ## Mission 1 : WEB & DNS
 ### DNS
+**Fichiers de configuration et installation**
+- [Configuration DNS](https://github.com/AdrienNini/ProjetAdmin/tree/Delivrable/dns/SOA)
+- [Installation du container](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND)
+
 **Difficultés rencontrées :**
 - Partir de zéro pour la création du Dockerfile pour bind9 fût un challenge. Etant donné que la configuration
     de DNS était quelque chose de nouveau pour nous, il nous a fallu un temps d’adaptation pour transcrire
@@ -12,6 +16,10 @@
     la view external dans le fichier named.conf.local a résolu notre problèmes.
 
 ### WEB
+**Fichiers de configuration et installation**
+- [Configuration Web](https://github.com/AdrienNini/ProjetAdmin/tree/Delivrable/nginx)
+- [Installation du container](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX)
+
 **Difficultés rencontrées :**
 - Nous avons d’abord testé toutes les configurations dans un container Docker et, lorsqu’elles étaient
     correctes, nous nous sommes attelés à la création du Dockerfile.
@@ -21,6 +29,10 @@
     Dockerfile.
 
 ### Base de Données
+**Fichiers de configuration et installation**
+- [Configuration Base de Données](https://github.com/AdrienNini/ProjetAdmin/tree/Delivrable/database)
+- [Installation du container](https://github.com/AdrienNini/ProjetAdmin/wiki/DB)
+
 **Difficultés rencontrées :**
 - L’installation de mysql ne nous a posé aucun soucis lors de l’installation dans un container ubuntu.
     Néanmoins, pour l’installer via un Dockerfile, il a fallu introduire un mot de passe en utilisant une
