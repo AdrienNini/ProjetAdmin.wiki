@@ -1,6 +1,6 @@
 # Installation de l'image : 
 
-Récupérer l'image : 
+Télécharger la dernière version de l'image : 
 ```
 $ docker pull adrien97nini/wt_web:latest
 ```
