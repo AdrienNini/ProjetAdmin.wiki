@@ -18,6 +18,10 @@ Démarrer le container avec docker compose :
 $ docker-compose up -d mail
 ```
 
-# Rapport de qualité serveur mail
+# Outils serveur mail
 
+**Controle de Qualité**
 Score de **9,7/10** sur [mail-tester.com](https://www.mail-tester.com/web-7ahxc)
+
+**MXTOOLBOX**
+[mxtoolbox.com](https://mxtoolbox.com/SuperTool.aspx?orktools#)
