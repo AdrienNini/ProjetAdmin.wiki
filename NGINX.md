@@ -31,3 +31,4 @@ Ex:
     RUN ln -s /etc/nginx/sites-available/nouveau-site.mondomaine.be /etc/nginx/sites-enabled/
     ...
     ```
+4. Ajouter le nouveau site au niveau du DNS (Ex: `nouveau-site     IN   CNAME   serverWeb`)
