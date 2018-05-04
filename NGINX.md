@@ -32,3 +32,4 @@ Ex:
     ...
     ```
 4. Ajouter le nouveau site au niveau du DNS (Ex: `nouveau-site     IN   CNAME   serverWeb`)
+5. Si vous souhaitez utiliser le protocole HTTPS, générez un nouveau certificat sur https://www.sslforfree.com/. Ensuite ajouter ce nouveau fichier au Dockerfile.
