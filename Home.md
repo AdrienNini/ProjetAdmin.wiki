@@ -18,8 +18,8 @@ Son infrastructure se base pour le moment sur un ERP en local et un site de vent
 # Schémas
 
 ## Schéma Logique
-![logique](https://github.com/AdrienNini/ProjetAdmin/blob/master/Sch%C3%A9ma/DiagramLogical.png)
+![logique](https://raw.githubusercontent.com/AdrienNini/ProjetAdmin/master/Sch%C3%A9ma/DiagramLogical.png)
 ## Schéma Physique
-![physique](https://github.com/AdrienNini/ProjetAdmin/blob/master/Sch%C3%A9ma/Physique.png)
+![physique](https://raw.githubusercontent.com/AdrienNini/ProjetAdmin/master/Sch%C3%A9ma/Physique.png)
 # Missions
 * [Mission 1: WEB & DNS](https://github.com/AdrienNini/ProjetAdmin/wiki/Mission-1)
