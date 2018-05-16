@@ -7,3 +7,6 @@
 3.3 [**DB**](https://github.com/AdrienNini/ProjetAdmin/wiki/DB)<br>
 3.4 [**MAIL**](https://github.com/AdrienNini/ProjetAdmin/wiki/MAIL)<br>
 3.5 [**VoIP**](https://github.com/AdrienNini/ProjetAdmin/wiki/VoIP)<br>
+4. **Configuration**<br>
+5. **Monitoring**<br>
+6. **Troubleshooting**<br>
