@@ -11,3 +11,4 @@
 4.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-Configuration)<br>
 5. **Monitoring**<br>
 6. **Troubleshooting**<br>
+6.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-Troubleshooting)<br>
