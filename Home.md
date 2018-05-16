@@ -8,12 +8,12 @@ Son infrastructure se base pour le moment sur un ERP en local et un site de vent
 ## Cahier des charges
 
 - Mise en place d'un serveur web pour : 
-    - Un site de vitrine ([wt1.ephec-ti.be](http://www.wt1.ephec-ti.be))
-    - Un site de vente b2b ([b2b.wt1.ephec-ti.be](http://b2b.wt1.ephec-ti.be))
-    - Un intranet uniquement accessible depuis le réseau interne ([intranet.ephec-ti.be](http://intranet.ephec-ti.be))
+    - [x] Un site de vitrine ([wt1.ephec-ti.be](http://www.wt1.ephec-ti.be))
+    - [x] Un site de vente b2b ([b2b.wt1.ephec-ti.be](http://b2b.wt1.ephec-ti.be))
+    - [x] Un intranet uniquement accessible depuis le réseau interne ([intranet.ephec-ti.be](http://intranet.ephec-ti.be))
 - Mise en place d'un serveur DNS : 
-    - SOA : accessible depuis l'extérieur
-    - Résolveur : accessible uniquement au réseau interne
+    - [x] SOA : accessible depuis l'extérieur
+    - [x] Résolveur : accessible uniquement au réseau interne
 
 # Schémas
 
