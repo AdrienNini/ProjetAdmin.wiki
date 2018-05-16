@@ -13,4 +13,4 @@ Modification pour un seul site :
 • /etc/nginx/sites-available/*nom_site*
 ```
 
-Toutes les réglages possible sont disponible à [cette adresse](https://nginx.org/en/docs/).
+Toutes les réglages possibles sont disponibles à [cette adresse](https://nginx.org/en/docs/).
