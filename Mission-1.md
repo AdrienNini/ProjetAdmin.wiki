@@ -1,7 +1,7 @@
 ## Mission 1 : WEB & DNS
 ### DNS
 **Fichiers de configuration et installation**
-- [Configuration DNS](https://github.com/AdrienNini/ProjetAdmin/tree/Delivrable/dns/SOA)
+- [Configuration DNS](https://github.com/AdrienNini/ProjetAdmin/tree/master/dns/SOA)
 - [Installation du container](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND)
 
 **Difficultés rencontrées :**
@@ -17,7 +17,7 @@
 
 ### WEB
 **Fichiers de configuration et installation**
-- [Configuration Web](https://github.com/AdrienNini/ProjetAdmin/tree/Delivrable/nginx)
+- [Configuration Web](https://github.com/AdrienNini/ProjetAdmin/tree/master/nginx)
 - [Installation du container](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX)
 
 **Difficultés rencontrées :**
@@ -27,20 +27,3 @@
     Il fallait en effet apprendre la syntaxe de ce dernier.
 - L’installation de PHP sur le serveur n’a pas posé de réels problèmes, hormis l’implémentation dans le
     Dockerfile.
-
-### Base de Données
-**Fichiers de configuration et installation**
-- [Configuration Base de Données](https://github.com/AdrienNini/ProjetAdmin/tree/Delivrable/database)
-- [Installation du container](https://github.com/AdrienNini/ProjetAdmin/wiki/DB)
-
-**Difficultés rencontrées :**
-- L’installation de mysql ne nous a posé aucun soucis lors de l’installation dans un container ubuntu.
-    Néanmoins, pour l’installer via un Dockerfile, il a fallu introduire un mot de passe en utilisant une
-    redirection de l’output en input avec l’utilisation de trois chevrons “<”.
-    L’inconvénient est que les containers ubuntu utilisent par défaut le dash et non le bash, il a donc fallu
-    utiliser RUN ["/bin/bash", "-c", “Les commandes contenant les chevrons"] pour passer ce problème.
-- Grâce à un tutoriel assez fourni, la base de données créée via le Dockerfile inclut déjà l’intégralité des
-    tables et des informations pour les tests.
-- Un problème restant est la difficulté de mettre en place une sécurité au niveau des mots de passe car la
-    compréhension des variables d’environnement est requise et le temps imparti ne nous a pas permis de
-    creuser aussi loin. Dès lors, les mots de passe apparaissent en clair dans les fichiers de configuration.
