@@ -1,4 +1,4 @@
-## Mission 3 : VoIP $ Https
+## Mission 3 : VoIP & Https
 ### VoIP
 **Fichiers de configuration et installation**
 - [Configuration DNS](https://github.com/AdrienNini/ProjetAdmin/tree/master/voip)
