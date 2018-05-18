@@ -16,4 +16,5 @@
 5. **Monitoring**<br>
 5.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-monitoring)<br>
 6. **Troubleshooting**<br>
+6.1 [**BIND**](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND-Troubleshooting)<br>
 6.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-Troubleshooting)<br>
