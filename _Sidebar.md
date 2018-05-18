@@ -8,6 +8,7 @@
 3.4 [**MAIL**](https://github.com/AdrienNini/ProjetAdmin/wiki/MAIL)<br>
 3.5 [**VoIP**](https://github.com/AdrienNini/ProjetAdmin/wiki/VoIP)<br>
 4. **Configuration**<br>
+4.1 [**BIND**](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND-Configuration)<br>
 4.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-Configuration)<br>
 5. **Monitoring**<br>
 5.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-monitoring)<br>
