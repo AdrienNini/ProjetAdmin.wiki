@@ -5,11 +5,12 @@
 2.3 [**Mission 3 : VoIP & HTTPS**](https://github.com/AdrienNini/ProjetAdmin/wiki/Mission-3) <br>
 2.4 [**Mission 4 : VoIP suite**](https://github.com/AdrienNini/ProjetAdmin/wiki/Mission-4)
 3. **Installation**<br>
-3.1 [**BIND**](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND)<br>
-3.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX)<br>
-3.3 [**DB**](https://github.com/AdrienNini/ProjetAdmin/wiki/DB)<br>
-3.4 [**MAIL**](https://github.com/AdrienNini/ProjetAdmin/wiki/MAIL)<br>
-3.5 [**VoIP**](https://github.com/AdrienNini/ProjetAdmin/wiki/VoIP)<br>
+3.1 [**Installation Globale**](https://github.com/AdrienNini/ProjetAdmin/wiki/Installation)<br>
+3.2 [**BIND**](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND)<br>
+3.3 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX)<br>
+3.4 [**DB**](https://github.com/AdrienNini/ProjetAdmin/wiki/DB)<br>
+3.5 [**MAIL**](https://github.com/AdrienNini/ProjetAdmin/wiki/MAIL)<br>
+3.6 [**VoIP**](https://github.com/AdrienNini/ProjetAdmin/wiki/VoIP)<br>
 4. **Configuration**<br>
 4.1 [**BIND**](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND-Configuration)<br>
 4.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-Configuration)<br>
