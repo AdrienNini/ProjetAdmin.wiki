@@ -5,13 +5,7 @@ Télécharger la dernière version de l'image:
 $ docker pull adrien97nini/wt_db:latest
 ```
 
-Arrêter et supprimer le container db actuel :
+Démarrer le service avec le `docker-compose` global : 
 ```
-$ docker stop db
-$ docker rm db
-```
-
-Démarrer un nouveau container sur base de la nouvelle image :
-```
-$ docker run --name db adrien97nini/wt_db:latest
+$ docker-compose up -d db
 ```
