@@ -1,7 +1,7 @@
-<p>L’entreprise WoodyToys nous a demandé de mettre en place 3 sites web :<br>
-Un site web "principal" présentant l’entreprise aux internautes. Ce site sera un site vitrine, statique : son contenu sera fixe. Il sera joignable à l’adresse www.woodytoys.be.</p>
+<p>L’entreprise WoodyToys nous a demandé de mettre en place 3 sites web :</p>
+<p>Un site web "principal" présentant l’entreprise aux internautes. Ce site sera un site vitrine, statique : son contenu sera fixe. Il sera joignable à l’adresse www.woodytoys.be.
 Nous devrons également mettre en place un site dynamique b2b s’appuyant sur une base de données contenant tous les produits vendu par le magasin (url : b2b.woodytoys.be). Il permettra aux revendeurs de passer des commandes.
-Enfin, le site intranet.woodytoys.be sera un intranet disponible uniquement aux employés du magasin.<p>
+Enfin, le site intranet.woodytoys.be sera un intranet disponible uniquement aux employés du magasin.</p>
 
 <p>Afin de donner une image professionnelle à l’entreprise, un service Mail devra être mis en place.
 Chaque employé disposera de son adresse e-mail sous la forme nom.prenom@<domaine>. Il est évident que les employés pourront communiquer entre eux et sauront également envoyer des mails aux adresses extérieures. Les responsables des services (b2b, contact client,...) disposeront d’adresses mail génériques.</p>
