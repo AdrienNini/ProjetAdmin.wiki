@@ -11,4 +11,7 @@ $ ./setup.sh alias add <email> <recipient> // Configure un alias d'une adresse v
 
 Pour connaitre l'ensemble des commandes disponibles, il suffit de taper `./setup.sh` sans arguments et une liste des commandes s'affichera.
 
+Pour configurer le serveur Mail en lui-même, un fichier de variable d'environnement permet de le faire simplement.
+Il suffit de modifier les variables et de relancer le `docker-compose`. La liste des variables d'environnement et de leurs effets sont détaillés sur le repository de l'image. 
+
 **Plus d'informations sur son fonctionnement et sa configuration sur [ce repository](https://github.com/tomav/docker-mailserver)**
