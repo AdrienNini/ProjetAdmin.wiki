@@ -5,15 +5,10 @@ Télécharger la dernière version de l'image :
 $ docker pull adrien97nini/wt_web:latest
 ```
 
-Arrêter et supprimer le container web actuel : 
+Démarrer le service avec le `docker-compose` global : 
 ```
-$ docker stop web
-$ docker rm web
+$ docker-compose up -d web
 ```
 
-Démarrer un nouveau container sur base de la nouvelle image  : 
-```
-$ docker run -d -v /home/dev/www:/var/www -p 80:80 -p 443:443 --name web adrien97nini/wt_web:latest
-```
 
 Placer les fichiers du site web dans le dossier /home/dev/www de la machine hôte
