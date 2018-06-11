@@ -22,3 +22,4 @@
 6.1 [**BIND**](https://github.com/AdrienNini/ProjetAdmin/wiki/BIND-Troubleshooting)<br>
 6.2 [**NGINX**](https://github.com/AdrienNini/ProjetAdmin/wiki/NGINX-Troubleshooting)<br>
 6.3 [**DB**](https://github.com/AdrienNini/ProjetAdmin/wiki/DB-TroubleShooting)<br>
+6.4 [**MAIL**](https://github.com/AdrienNini/ProjetAdmin/wiki/MAIL-TroubleShooting)<br>
