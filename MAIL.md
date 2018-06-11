@@ -2,7 +2,7 @@
 
 **Basé sur l'image  de [tvial/docker-mailserver](https://hub.docker.com/r/tvial/docker-mailserver/).**
 
-Démarrer le container avec docker compose : 
+Démarrer le service avec le `docker-compose` global : 
 ```
 $ docker-compose up -d mail
 ```
