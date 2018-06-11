@@ -1,9 +1,7 @@
 # TroubleShooting de Bind9 : 
 
-Explication
+Plusieurs outils permettent de troubleshooter le DNS, en voici une liste non-exhaustive : 
 
-```
-• path
-```
-
-
+- Commande dig
+- [mxtoolbox.com](https://mxtoolbox.com)
+- Uptime robot qui permet de monitorer le container
