@@ -1,7 +1,6 @@
 # Installation et lancement du container Mail
 
-**Basé sur l'image  de [tvial/docker-mailserver](https://hub.docker.com/r/tvial/docker-mailserver/).
-Plus d'informations sur son fonctionnement et sa configuration sur [ce repository](https://github.com/tomav/docker-mailserver)**
+**Basé sur l'image  de [tvial/docker-mailserver](https://hub.docker.com/r/tvial/docker-mailserver/).**
 
 Télécharger le script download.sh depuis le repository GitHub : 
 ```
