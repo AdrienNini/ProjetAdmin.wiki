@@ -14,6 +14,21 @@ Son infrastructure se base pour le moment sur un ERP en local et un site de vent
 - Mise en place d'un serveur DNS : 
     - [x] SOA : accessible depuis l'extérieur
     - [x] Résolveur : accessible uniquement au réseau interne
+- Mise en place d'un serveur Mail : 
+    - [x] Adresses pour les employés nom.prenom@wt1.ephec-ti.be
+    - [x] Adresses génériques pour les services principaux (contact client, b2b,...)
+- Mise en place de la VoIP : 
+    - [x] Ajout d'un service de VoIP pour les différents départements
+    - [x] Les ouvriers travaillant à l’atelier disposent d’un poste de téléphonie IP, ils peuvent joindre les autres 
+      départements internes.
+    - [x] Les comptables, les commerciaux, le directeur et la secrétaire ont un softphone installé sur leurs ordinateurs.
+    - [x] Les commerciaux peuvent appeler tout le monde aussi bien en externe qu’en interne (sauf le directeur). Ils 
+      possèdent aussi un smartphone afin de rester joignable lors de leurs déplacements.
+    - [x] Le service comptable possède deux postes possédant un numéro unique. Lorsqu’on appelle le service, les deux 
+      téléphones sonnent. Chaque poste a également un numéro unique.
+    - [x] La secrétaire et le directeur peuvent joindre tous les postes de l’entreprise mais seule la secrétaire est 
+      capable de joindre le directeur. Elle se charge donc de transférer les appels.
+    - [x] Tous les départements ont une boîte vocale.
 
 # Schémas
 
